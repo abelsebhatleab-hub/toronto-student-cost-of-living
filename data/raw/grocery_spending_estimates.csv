@@ -1,0 +1,11 @@
+source,reference_year,geography,basis,monthly_cost_cad_low,monthly_cost_cad_high,notes
+Statistics Canada Survey of Household Spending,2023,Canada,One-person household - food from stores,383,383,annual $4595 divided by 12
+Remitbee (StatCan-based),2026,Canada,Per-person groceries (price-updated),310,320,2023 spending adjusted for grocery inflation
+Remitbee (StatCan-based),2025,Canada,Per-person groceries (price-updated),309,315,2023 spending adjusted for grocery inflation
+Numbeo via CareerBeacon,Nov 2026,Toronto,Average person groceries,472,472,crowdsourced Numbeo data
+Numbeo via Expatica,Jun 2026,Toronto,Household of one - groceries,502,502,crowdsourced Numbeo data
+Numbeo via Townleap,Apr 2026,Toronto,Groceries (basket estimate),287,287,crowdsourced Numbeo data
+Expat.com,Dec 2025,Toronto,Single person groceries,350,550,guide estimate
+LoanExpress,2025,Canada,One person groceries,297,400,guide estimate
+TMU official meal plan,2025-26,Toronto,Food - meal plan (annual $5320-$7239 / 8 months),665,905,monthly equivalent over 8-month academic year
+U of T official meal plan,2025-26,Toronto,Food - meal plan (annual $7408-$8164 / 8 months),926,1021,monthly equivalent over 8-month academic year

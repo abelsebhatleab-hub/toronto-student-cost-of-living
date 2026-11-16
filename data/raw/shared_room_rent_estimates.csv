@@ -1,0 +1,9 @@
+source,period,area,room_type,rent_low_cad,rent_high_cad,notes
+Statistics Canada table 46-10-0092-01,Q2 2026,Toronto CMA,Room in a shared unit,840,840,average asking rent
+Moving2Canada,Apr 2025,Downtown Toronto,Room in a shared house,1100,1500,based on recent listings
+Moving2Canada,Apr 2025,Outside downtown core,Room in a shared house,850,,prices begin around $850/month
+Moving2Canada,Apr 2025,Near University of Toronto,Room in a shared house (student area),1000,1000,typical listing near campus
+CanadaSmarts,2026,Downtown Toronto,Shared room (2BR split),1100,1500,per person
+CanadaSmarts,2026,Outer boroughs (Scarborough/Etobicoke/North York),Shared room,850,1050,per person
+CanadaSmarts,2026,Suburban Toronto,Room in 4BR house split (incl. utilities),700,900,per person
+IDP Education,2025,Toronto,Shared housing,500,1200,estimated range
